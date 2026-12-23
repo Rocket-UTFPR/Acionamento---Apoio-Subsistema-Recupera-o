@@ -5015,7 +5015,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/891/esp-wroom-32_datasheet_en-1223836.pdf"
 			(at 172.72 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6251,7 +6251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9029/Lithium-Ion-Battery_Holders.pdf"
 			(at 31.75 63.246 90)
 			(hide yes)
 			(show_name no)
@@ -6605,7 +6605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/DC-DC-Converters_TI_TPS63020DSJR_TPS63020DSJR_C15483.html"
+		(property "Datasheet" "https://www.alldatasheet.com/datasheet-pdf/pdf/355210/TI/TPS63020DSJR.html"
 			(at 73.66 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7429,7 +7429,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.alldatasheet.com/datasheet-pdf/pdf/58981/DIODES/BZX55C5V1.html"
 			(at 236.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7508,7 +7508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=DFE252012F-1R0M%23&productCategoryId=inductor"
 			(at 73.66 76.2 0)
 			(hide yes)
 			(show_name no)
